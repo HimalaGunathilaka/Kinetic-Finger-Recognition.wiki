@@ -32,7 +32,7 @@ The system involves building a glove-like wearable device capable of detecting t
 | 11~12 |                                                                                                                                      |
 
 # Hardware Architecture diagram
-<img width="3266" height="1466" alt="Blank diagram - Page 1(4)" src="https://github.com/user-attachments/assets/66989525-633d-4d64-a748-bed8020b0c32" />
+<img style="width:50%; height:auto;" alt="Blank diagram - Page 1(4)" src="https://github.com/user-attachments/assets/66989525-633d-4d64-a748-bed8020b0c32" />
 
 # Software Architecture diagram
 <img style="width:50%; height:auto;" alt="Blank diagram - Page 1(2)" src="https://github.com/user-attachments/assets/afe6a060-454d-460d-8592-f0423e536e80" />
