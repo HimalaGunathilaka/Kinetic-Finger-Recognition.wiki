@@ -26,10 +26,10 @@ The system involves building a glove-like wearable device capable of detecting t
 | 5~6   | Re-module the enclosure.                                                                          |
 | 6~7   | Make a simple UI showing what tap give what character.                                                                                                                                     |
 | 7~8   | Adjust key combinations and timing for better UX.                                                                                                                                     |
-| 8~9   |                                                                                                                                      |
-| 9~10  |                                                                                                                                      |
-| 10~11 |                                                                                                                                      |
-| 11~12 |                                                                                                                                      |
+| 8~9   | Move from serial communication to wireless communication. Send a compiled string from BLE.                                                                                                                                     |
+| 9~10  | Attach a battery and isolate the physical device.                                                                                                                                     |
+| 10~11 | For further updates and debugging                                                                                                                                     |
+| 11~12 | For further updates and debugging                                                                                                                                     |
 
 # Hardware Architecture diagram
 <img  style="width: 50%; height: auto;" alt="Blank diagram - Page 1(8)" src="https://github.com/user-attachments/assets/970c6d3e-9c0d-44fc-bd28-13e9fe37d7bb" />
