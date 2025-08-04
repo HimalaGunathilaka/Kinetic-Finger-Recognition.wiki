@@ -39,3 +39,9 @@ The system involves building a glove-like wearable device capable of detecting t
 
 # State diagram
 <img  style="width: 50%; height: auto;" alt="Blank diagram - Page 1(13)" src="https://github.com/user-attachments/assets/1d8a8098-cb65-41e2-a59d-0925af861028" />
+
+# Data flow diagram
+<img  style="width: 50%; height: auto;" alt="Blank diagram - Page 1(11)" src="https://github.com/user-attachments/assets/8dca549f-2946-4432-b98b-79e928876457" />
+
+# Flow chart
+<img  style="width: 50%; height: auto;" alt="Blank diagram - Page 1(12)" src="https://github.com/user-attachments/assets/61051510-4c60-404d-a7cc-ed2dccf126d4" />
