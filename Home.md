@@ -19,13 +19,13 @@ The system involves building a glove-like wearable device capable of detecting t
 
 | Week  | Objective                                                                                                                            |
 | ----- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| 1~2   | Mount an accelerometer on a finger and evaluate motion capture reliability. If ineffective, switch to the optical sensor and test it.      |
-| 2~3   | Calibrate and test piezo sensors for tap detection. Build safety circuits for them.                                     |
+| 1~2   | Mount an accelerometer on finger and test if reliable motion capture can be done. Otherwise roll back to optical sensor module. (Decide both ways are infeasible and complex for the time limit)      |
+| 2~3   | Calibrate and test piezo senors on detection of taps. (Make the safety circuit for them as well)                                     |
 | 3~4   | Visualize pointer finger movement on screen when in contact with a surface. Develop a basic drawing canvas. |
-| 4~5   | Train a machine learning model to recognize drawn symbols.                                                                              |
-| 5~6   | Map functional inputs like Shift, Enter, etc., to other fingers.                                                                          |
-| 6~7   |                                                                                                                                      |
-| 7~8   |                                                                                                                                      |
+| 4~5   | Capture events for a specific time creating a compiled string. Map that string to character from the computer.                                                                              |
+| 5~6   | Re-module the enclosure.                                                                          |
+| 6~7   | Make a simple UI showing what tap give what character.                                                                                                                                     |
+| 7~8   | Adjust key combinations and timing for better UX.                                                                                                                                     |
 | 8~9   |                                                                                                                                      |
 | 9~10  |                                                                                                                                      |
 | 10~11 |                                                                                                                                      |
