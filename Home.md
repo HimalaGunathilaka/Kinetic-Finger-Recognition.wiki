@@ -23,8 +23,8 @@ The system involves building a glove-like wearable device capable of detecting t
 | 2~3   | Calibrate and test piezo senors on detection of taps. (Make the safety circuit for them as well)                                                                                                 |
 | 3~4   | Capture events for a specific time creating a compiled string. Map that string to character from the computer.                                                                                   |
 | 4~5   | Re-module the enclosure.                                                                                                                                                                         |
-| 5~6   | Make a simple UI showing what tap give what character.                                                                                                                                           |
-| 6~7   | Adjust key combinations and timing for better UX.                                                                                                                                                |
+| 5~6   | Make UI and update the enclosure.                                                                                                                                                                |
+| 6~7   | Adjust key combinations and timing for better UX. ==At side mount back the accelerometer to track rotations of the hand to map them for backspace or keyswitch.==                                |
 | 7~8   | Make better capping for the piezo sensors                                                                                                                                                        |
 | 8~9   | Move from serial communication to wireless communication. Send a compiled string from BLE.                                                                                                       |
 | 9~10  | Attach a battery and isolate the physical device.                                                                                                                                                |
