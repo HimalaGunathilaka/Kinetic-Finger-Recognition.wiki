@@ -17,20 +17,21 @@ The system involves building a glove-like wearable device capable of detecting t
 
 # Timeline
 
-| Week  | Objective                                                                                                                                                                                        |
-| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1~2   | Mount an accelerometer on finger and test if reliable motion capture can be done. Otherwise roll back to optical sensor module. (Decide both ways are infeasible and complex for the time limit) |
-| 2~3   | Calibrate and test piezo senors on detection of taps. (Make the safety circuit for them as well)                                                                                                 |
-| 3~4   | Capture events for a specific time creating a compiled string. Map that string to character from the computer.                                                                                   |
-| 4~5   | Re-module the enclosure.                                                                                                                                                                         |
-| 5~6   | Make UI and update the enclosure.                                                                                                                                                                |
-| 6~7   | Adjust key combinations and timing for better UX. ==At side mount back the accelerometer to track rotations of the hand to map them for backspace or keyswitch.==                                |
-| 7~8   | Make better capping for the piezo sensors                                                                                                                                                        |
-| 8~9   | Move from serial communication to wireless communication. Send a compiled string from BLE.                                                                                                       |
-| 9~10  | Attach a battery and isolate the physical device.                                                                                                                                                |
-| 10~11 | For further updates and debugging                                                                                                                                                                |
-| 11~12 | For further updates and debugging                                                                                                                                                                |
+| Week  | Objective                                                                                                                                                                                                                          |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1~2   | Mount an accelerometer on finger and test if reliable motion capture can be done. Otherwise roll back to optical sensor module. (Decide both ways are infeasible and complex for the time limit) Decided to go with piezo sensors. |
+| 2~3   | Calibrate and test piezo senors on detection of taps. (Make the safety circuit for them as well)                                                                                                                                   |
+| 3~4   | Capture events for a specific time creating a compiled string. Map that string to character from the computer.                                                                                                                     |
+| 4~5   | Re-module the enclosure.                                                                                                                                                                                                           |
+| 5~6   | Make UI and update the enclosure.                                                                                                                                                                                                  |
+| 6~7   | Find a better way to map the keys.                                                                                                                                                                                                 |
+| 7~8   | Make better capping for the piezo sensors                                                                                                                                                                                          |
+| 8~9   | Move from serial communication to wireless communication. Send a compiled string from BLE.                                                                                                                                         |
+| 9~10  | Attach a battery and isolate the physical device.                                                                                                                                                                                  |
+| 10~11 | For further updates and debugging                                                                                                                                                                                                  |
+| 11~12 | For further updates and debugging                                                                                                                                                                                                  |
 
+# Weekly Updates
 # Hardware Architecture diagram
 <img  style="width: 50%; height: auto;" alt="Blank diagram - Page 1(8)" src="https://github.com/user-attachments/assets/970c6d3e-9c0d-44fc-bd28-13e9fe37d7bb" />
 
