@@ -1,2 +1,3 @@
 - Mainly dealing with the glove. Because of the structure, hard to get to get true positive signals and test the piezo themselves.
 - Identified that interrupt driven design can be more power efficient. [See here](https://github.com/HimalaGunathilaka/Kinetic-Finger-Recognition/wiki/Improvements#Power-consumption-reduction)
+- Found a BLE library for esp32 for giving mouse and keyboard commands - https://github.com/T-vK/ESP32-BLE-Keyboard.git
