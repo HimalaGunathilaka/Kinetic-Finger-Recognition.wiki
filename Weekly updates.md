@@ -1,0 +1,3 @@
+- Mainly dealing with the glove. Because of the structure, hard to get to get true positive signals and test the piezo themselves.
+- Identified that interrupt driven design can be more power efficient. [See here](Improvements.md#Power consumption reduction)
+- 

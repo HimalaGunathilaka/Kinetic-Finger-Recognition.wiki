@@ -6,7 +6,7 @@ The hand is the most frequently used organ of the body for performing fine tasks
 
 The system involves building a glove-like wearable device capable of detecting taps and finger movements on a surface.
 
-## Functional objectives
+## Main hardware considered
 
 | Function                                                  | Module or feature of use                                                                                                                                                                                                                                                          |
 | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -24,14 +24,12 @@ The system involves building a glove-like wearable device capable of detecting t
 | 3~4   | Capture events for a specific time creating a compiled signal. Map that signal to character from the computer.                                                                                                                     |
 | 4~5   | Re-module the enclosure. (Used interrupts instead of polling.)                                                                                                                                                                     |
 | 5~6   | Make a proper UI and update the enclosure. (Mapped tap combinations to keys.)                                                                                                                                                      |
-| 6~7   | Test and calibrate timings for keys.                                                                                                                                                                                               |
+| 6~7   | Test and calibrate timings for keys. (If possible update the enclosure.)                                                                                                                                                           |
 | 7~8   | Attach a battery and isolate the physical device.                                                                                                                                                                                  |
 | 8~9   | Move from serial communication to wireless communication. Send a compiled string from BLE.                                                                                                                                         |
 | 9~10  | Increase the scope for beyond computers to android.                                                                                                                                                                                |
 | 10~11 | For further updates and debugging                                                                                                                                                                                                  |
 | 11~12 | For further updates and debugging                                                                                                                                                                                                  |
-
-# Weekly Updates
 # Hardware Architecture diagram
 <img  style="width: 50%; height: auto;" alt="Blank diagram - Page 1(8)" src="https://github.com/user-attachments/assets/970c6d3e-9c0d-44fc-bd28-13e9fe37d7bb" />
 
